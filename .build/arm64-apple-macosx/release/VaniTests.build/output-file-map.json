@@ -1,0 +1,22 @@
+{
+  "": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/VaniTests.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/VaniTests.o",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/master.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/SafetyWatchdogTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/SafetyWatchdogTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/SafetyWatchdogTests.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TextPolisherTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TextPolisherTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TextPolisherTests.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TranscriptionServiceTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TranscriptionServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniTests.build/TranscriptionServiceTests.swiftdeps"
+  }
+}

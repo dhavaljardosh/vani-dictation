@@ -1,0 +1,1 @@
+{"location":"AudioRecorder.swift:start","sessionId":"2a50a2","message":"AudioRecorder.start","runId":"initial","data":{"hwChannels":1,"hwSampleRate":48000,"hwCommonFormat":"AVAudioCommonFormat(rawValue: 1)","fileURL":"rec-1776656342.caf"},"hypothesisId":"H1,H2","timestamp":1776656342028}

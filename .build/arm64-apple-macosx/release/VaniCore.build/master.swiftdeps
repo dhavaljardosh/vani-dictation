@@ -1,0 +1,23 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "98c6d7b5f4277760cd933232e1d77172ff992bd21c936ac5c0af0a625fbeeaad"
+build_start_time: [1779900435, 813957000]
+build_end_time: [1779900438, 491753000]
+inputs:
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift": [1777676173, 913626034]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift": [1777676173, 913779360]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift": [1776554186, 816016566]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift": [1776575732, 266805145]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift": [1777676173, 910156442]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift": [1776576386, 90627565]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift": [1776558820, 824242554]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift": [1776575496, 174971281]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift": [1777676173, 913790547]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift": [1776575514, 894119609]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift": [1776557686, 136155552]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift": [1779864025, 669801868]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift": [1779900423, 21329680]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift": [1776559576, 172407675]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift": [1776557280, 623111969]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift": [1777676173, 913752310]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift": [1776576390, 802973290]
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift": [1776557254, 471740109]

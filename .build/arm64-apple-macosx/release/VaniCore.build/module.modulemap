@@ -1,0 +1,4 @@
+module VaniCore {
+    header "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/VaniCore-Swift.h"
+    requires objc
+}

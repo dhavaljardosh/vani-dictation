@@ -1,0 +1,993 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.xctest/Contents/MacOS/VaniPackageTests",
+      "packagePath" : "/Users/dhavaljardosh/Documents/vani",
+      "productName" : "VaniPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.Vani-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/sources",
+      "importPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "Vani",
+      "moduleOutputPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/Vani.swiftmodule",
+      "objects" : [
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/main.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "Vani_main",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "vani"
+      ],
+      "outputFileMapPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/Vani.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift"
+      ],
+      "tempsPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.VaniCore-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/sources",
+      "importPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VaniCore",
+      "moduleOutputPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniCore.swiftmodule",
+      "objects" : [
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/AppDelegate.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/AudioRecorder.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/HotkeyManager.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/LLMPolishEngine.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/Log.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/ModelInstaller.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/Permissions.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/PolishEngine.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/SafetyWatchdog.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/SettingsManager.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/TextInjector.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/TextPolisher.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/TranscriptionService.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/HUDView.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/HUDWindowController.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/MenuBarController.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/PreferencesWindow.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/WaveformBars.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/VaniCore-Swift.h",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "vani"
+      ],
+      "outputFileMapPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniCore.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift",
+        "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift"
+      ],
+      "tempsPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.VaniPackageTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/sources",
+      "importPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VaniPackageTests",
+      "moduleOutputPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/VaniPackageTests-Swift.h",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "vani"
+      ],
+      "outputFileMapPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.VaniTests-arm64-apple-macosx15.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/sources",
+      "importPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniCore.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "VaniTests",
+      "moduleOutputPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniTests.swiftmodule",
+      "objects" : [
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/SafetyWatchdogTests.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/TextPolisherTests.swift.o",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/TranscriptionServiceTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-enable-batch-mode",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-module-cache-path",
+        "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-Xfrontend",
+        "-experimental-lazy-typecheck",
+        "-Xfrontend",
+        "-experimental-skip-all-function-bodies",
+        "-Xfrontend",
+        "-experimental-allow-module-with-compiler-errors",
+        "-Xfrontend",
+        "-empty-abi-descriptor",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "vani"
+      ],
+      "outputFileMapPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules/VaniTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : true,
+      "sources" : [
+        "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift",
+        "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift",
+        "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift"
+      ],
+      "tempsPath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "Vani" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "Vani",
+      "-package-name",
+      "vani",
+      "-incremental",
+      "-c",
+      "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift",
+      "-I",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "Vani_main",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "vani",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "VaniCore" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VaniCore",
+      "-package-name",
+      "vani",
+      "-incremental",
+      "-c",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift",
+      "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift",
+      "-I",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/VaniCore-Swift.h",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "vani",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "VaniPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VaniPackageTests",
+      "-package-name",
+      "vani",
+      "-incremental",
+      "-c",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/VaniPackageTests-Swift.h",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "vani",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "VaniTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "VaniTests",
+      "-package-name",
+      "vani",
+      "-incremental",
+      "-c",
+      "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift",
+      "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift",
+      "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift",
+      "-I",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-enable-batch-mode",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-module-cache-path",
+      "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-Xfrontend",
+      "-experimental-lazy-typecheck",
+      "-Xfrontend",
+      "-experimental-skip-all-function-bodies",
+      "-Xfrontend",
+      "-experimental-allow-module-with-compiler-errors",
+      "-Xfrontend",
+      "-empty-abi-descriptor",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "vani",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "Vani" : [
+      "VaniCore"
+    ],
+    "VaniCore" : [
+
+    ],
+    "VaniPackageTests" : [
+      "VaniTests",
+      "VaniCore"
+    ],
+    "VaniTests" : [
+      "VaniCore"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "enableAllTraits" : false
+  },
+  "writeCommands" : {
+    "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/Vani.build/sources"
+    },
+    "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniCore.build/sources"
+    },
+    "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniPackageTests.build/sources"
+    },
+    "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/VaniTests.build/sources"
+    },
+    "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/dhavaljardosh/Documents/vani/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

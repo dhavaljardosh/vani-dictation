@@ -1,0 +1,6 @@
+version: "Apple Swift version 6.1.2 (swiftlang-6.1.2.1.2 clang-1700.0.13.5)"
+options: "3585ee2c12f028514a04c05d63c46cd5f8a19dd60d7127951c3e4b93de0740f7"
+build_start_time: [1779900438, 591066000]
+build_end_time: [1779900438, 736296000]
+inputs:
+  "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift": [1777676173, 913715826]

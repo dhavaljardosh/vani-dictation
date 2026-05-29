@@ -1,0 +1,23 @@
+{
+  "": {
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/master.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/SafetyWatchdogTests.swift": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/SafetyWatchdogTests.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/SafetyWatchdogTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/SafetyWatchdogTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/SafetyWatchdogTests.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TextPolisherTests.swift": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TextPolisherTests.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TextPolisherTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TextPolisherTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TextPolisherTests.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Tests/VaniTests/TranscriptionServiceTests.swift": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TranscriptionServiceTests.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TranscriptionServiceTests.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TranscriptionServiceTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/debug/VaniTests.build/TranscriptionServiceTests.swiftdeps"
+  }
+}

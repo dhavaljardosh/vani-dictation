@@ -1,0 +1,12 @@
+{
+  "": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/VaniPackageTests.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/VaniPackageTests.o",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/master.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.derived/runner.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/runner.swiftdeps"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/VaniCore.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/VaniCore.o",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/master.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/AppDelegate.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AppDelegate.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AppDelegate~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AppDelegate.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/AudioRecorder.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AudioRecorder.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AudioRecorder~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/AudioRecorder.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/HotkeyManager.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HotkeyManager.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HotkeyManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HotkeyManager.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/LLMPolishEngine.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/LLMPolishEngine.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/LLMPolishEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/LLMPolishEngine.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Log.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Log.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Log~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Log.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/ModelInstaller.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/ModelInstaller.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/ModelInstaller~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/ModelInstaller.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/Permissions.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Permissions.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Permissions~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/Permissions.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/PolishEngine.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PolishEngine.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PolishEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PolishEngine.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SafetyWatchdog.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SafetyWatchdog.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SafetyWatchdog~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SafetyWatchdog.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/SettingsManager.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SettingsManager.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SettingsManager~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/SettingsManager.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextInjector.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextInjector.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextInjector~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextInjector.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TextPolisher.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextPolisher.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextPolisher~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TextPolisher.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/Managers/TranscriptionService.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TranscriptionService.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TranscriptionService~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/TranscriptionService.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDView.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDView.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDView~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDView.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/HUDWindowController.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDWindowController.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDWindowController~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/HUDWindowController.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/MenuBarController.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/MenuBarController.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/MenuBarController~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/MenuBarController.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/PreferencesWindow.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PreferencesWindow.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PreferencesWindow~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/PreferencesWindow.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/VaniCore/UI/WaveformBars.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/WaveformBars.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/WaveformBars~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniCore.build/WaveformBars.swiftdeps"
+  }
+}

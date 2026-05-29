@@ -1,0 +1,4 @@
+module VaniPackageTests {
+    header "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/VaniPackageTests.build/VaniPackageTests-Swift.h"
+    requires objc
+}

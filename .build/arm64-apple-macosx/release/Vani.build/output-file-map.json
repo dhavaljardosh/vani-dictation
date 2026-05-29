@@ -1,0 +1,12 @@
+{
+  "": {
+    "dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/Vani.d",
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/Vani.o",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/master.swiftdeps"
+  },
+  "/Users/dhavaljardosh/Documents/vani/Sources/Vani/main.swift": {
+    "object": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/main.swift.o",
+    "swiftmodule": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/main~partial.swiftmodule",
+    "swift-dependencies": "/Users/dhavaljardosh/Documents/vani/.build/arm64-apple-macosx/release/Vani.build/main.swiftdeps"
+  }
+}
